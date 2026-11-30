@@ -54,34 +54,41 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Escolhi organizar minha rotina semanal de estudos com a ajuda da Inteligência Artificial. Tenho dificuldade para organizar meus horários e distribuir as atividades da faculdade. Essa tarefa é importante porque quero melhorar minha organização, aproveitar melhor meu tempo e ter um bom desempenho acadêmico.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei dois modelos de IA para facilitar meus estudos universitários. O primeiro ajuda na compreensão das matérias e o segundo organiza minha rotina acadêmica.
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
-```
+ATALHO 1 – TUTOR UNIVERSITÁRIO
+Você é meu tutor universitário particular. Explique os conteúdos de maneira simples e didática, apresente conceitos importantes e exemplos práticos. Crie exercícios, faça perguntas para verificar minha aprendizagem e corrija minhas respostas explicando os erros. Meu objetivo é compreender as matérias e melhorar meu desempenho acadêmico.
 
+'''
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+
+
+ATALHO 2 – ORGANIZADOR INTELIGENTE DE ESTUDOS
+
+Você é meu assistente de organização acadêmica. Ajude a organizar minha rotina semanal, distribuir matérias, priorizar atividades e reservar momentos para exercícios, revisões e descanso. Considere minha disponibilidade e não crie compromissos sem minha autorização.
 ```
 
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+OBJETIVO: Organizar minha rotina semanal de estudos.
+CONTEXTO: Sou estudante universitária e tenho dificuldade para organizar meus horários e atividades acadêmicas.
+RECURSOS: Inteligência Artificial, disponibilidade semanal e atividades da faculdade.
+LIMITES: Não alterar compromissos, não inventar atividades e aguardar minha aprovação antes de executar ações.
+CRITÉRIO DE SUCESSO: Criar um cronograma organizado, equilibrado e compatível com minha disponibilidade.
 ```
-
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
-
+A IA apresentou uma proposta de planejamento semanal com duas horas de estudo por noite, de segunda a sexta-feira, e horários flexíveis nos finais de semana. Analisei a proposta e identifiquei que preciso inserir minhas disciplinas e compromissos reais antes de aprovar o cronograma definitivo.
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+A IA elaborou uma proposta de planejamento semanal considerando minha disponibilidade de duas horas por noite, de segunda a sexta-feira, e horários flexíveis nos finais de semana. Analisei a proposta e identifiquei que ela poderá ser ajustada conforme minhas atividades acadêmicas.
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Aprendi que a inteligência artificial pode ajudar na organização da minha rotina universitária. A experiência me mostrou como elaborar pedidos, analisar sugestões e utilizar a tecnologia para melhorar meus estudos.
