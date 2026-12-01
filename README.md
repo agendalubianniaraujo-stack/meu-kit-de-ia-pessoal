@@ -90,3 +90,44 @@ A IA elaborou uma proposta de planejamento semanal considerando minha disponibil
 ### Como Foi para Você
 
 Aprendi que a inteligência artificial pode ajudar na organização da minha rotina universitária. A experiência me mostrou como elaborar pedidos, analisar sugestões e utilizar a tecnologia para melhorar meus estudos.
+
+
+ 
+
+## Projeto: Gráfico de Conhecimento Jurídico com Neo4j
+
+### 1. Objetivo
+Desenvolver um gráfico de conhecimento jurídico utilizando o Neo4j, organizando ramos do Direito, disciplinas e temas jurídicos por meio de relacionamentos.
+
+### 2. Modelo do Grafo
+
+**Nós:**
+- Ramo
+- Disciplina
+- Tema
+
+**Relacionamentos:**
+- PERTENCE_A: conecta disciplinas aos respectivos ramos do Direito.
+- ESTUDADO_EM: conecta temas às respectivas disciplinas.
+
+### 3. Tecnologias utilizadas
+- Neo4j AuraDB
+- Neo4j Bloom
+- Linguagem Cypher
+
+### 4. Consultas realizadas
+- Criação dos ramos e disciplinas.
+- Criação dos temas jurídicos.
+- Consulta dos temas por disciplina.
+- Consulta dos ramos e suas disciplinas.
+- Visualização dos relacionamentos do grafo.
+
+### 5. Evidência visual
+
+![Visualização do grafo jurídico](bloom-visualisation.png)
+
+### 6. Resultado
+
+O projeto permitiu representar visualmente a estrutura do conhecimento jurídico, demonstrando como bancos de dados em grafos podem organizar e relacionar informações de maneira clara e eficiente.
+
+Projeto desenvolvido para fins acadêmicos, como atividade prática de estudo sobre bancos de dados em grafos.
